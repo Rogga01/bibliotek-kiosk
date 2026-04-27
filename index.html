@@ -2,6 +2,7 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="15">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stadsbiblioteket Romanen</title>
   <style>
@@ -21,18 +22,9 @@
 <body>
   <p>Laddar bokningar…</p>
   <script>
-    var TARGET = 'https://uddevalla.rbok.se/informationskalender?id=86f88936-ea70-4566-8800-801c483c5a5b';
-    var INTERVAL = 15000;
-
-    function go() {
-      window.location.replace(TARGET + '&_r=' + Date.now());
-    }
-
-    go();
-
-    setInterval(function() {
-      window.location.replace(TARGET + '&_r=' + Date.now());
-    }, INTERVAL);
+    window.location.replace(
+      'https://uddevalla.rbok.se/informationskalender?id=86f88936-ea70-4566-8800-801c483c5a5b&_r=' + Date.now()
+    );
   </script>
 </body>
 </html>
