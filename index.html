@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stadsbiblioteket Romanen</title>
+  <style>
+    body {
+      margin: 0;
+      background: #1a1a2e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: sans-serif;
+      color: #fff;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <p>Laddar bokningar…</p>
+  <script>
+    var TARGET = 'https://uddevalla.rbok.se/informationskalender?id=86f88936-ea70-4566-8800-801c483c5a5b';
+    var INTERVAL = 15000;
+
+    function go() {
+      window.location.replace(TARGET + '&_r=' + Date.now());
+    }
+
+    go();
+
+    setInterval(function() {
+      window.location.replace(TARGET + '&_r=' + Date.now());
+    }, INTERVAL);
+  </script>
+</body>
+</html>
